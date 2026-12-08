@@ -358,6 +358,33 @@ Se elaboró el archivo README.md para documentar el objetivo del proyecto, las h
 
 ![Documentación del proyecto](evidencias/15_documentacion_readme.png)
 
+### Evidencia 16. Subida exitosa del proyecto a GitHub
+
+Una vez finalizado el desarrollo, la ejecución y la documentación del sistema de recomendación de productos, se prepararon los archivos mediante el comando `git add` y se registraron los cambios mediante `git commit`.
+
+Posteriormente, se ejecutó el comando `git push origin main` para transferir los archivos desde el repositorio local al repositorio remoto de GitHub.
+
+Durante este proceso fue necesario configurar la identidad del usuario en Git y autorizar el acceso mediante Git Credential Manager.
+
+La terminal confirmó que la transferencia de los archivos se completó exitosamente, sin errores.
+
+![Evidencia 16 - Subida exitosa a GitHub](evidencias/16_subida_exitosa_github.png)
+
+### Evidencia 17. Verificación del repositorio publicado en GitHub
+
+Se accedió al repositorio remoto AI_Project mediante el navegador web para verificar la correcta publicación del proyecto.
+
+Se comprobó la disponibilidad del código fuente en Python, la base de datos de productos, el archivo README.md y la carpeta de evidencias.
+
+Además, se verificó que el repositorio fuera público y que la documentación se visualizara correctamente, facilitando su revisión por parte del docente.
+
+Repositorio del proyecto:
+
+https://github.com/pulgarlinna/AI_Project
+
+![Evidencia 17 - Publicación del repositorio en GitHub](evidencias/17_publicacion_repositorio_github.png)
+
+
 ---
 
 ## 17. Reflexión final del proceso
