@@ -1,0 +1,16 @@
+product_id,name,category,description,price
+1,Café molido,Bebidas,Café tostado molido intenso aromático,4500
+2,Café en grano,Bebidas,Café tostado en grano intenso aromático,5500
+3,Té negro,Bebidas,Té natural de sabor intenso,2500
+4,Té verde,Bebidas,Té natural de hierbas antioxidantes,2800
+5,Chocolate caliente,Bebidas,Bebida de cacao dulce caliente,3200
+6,Audífonos inalámbricos,Tecnología,Audífonos Bluetooth portátiles recargables,24990
+7,Audífonos deportivos,Tecnología,Audífonos Bluetooth resistentes al agua,29990
+8,Parlante portátil,Tecnología,Parlante Bluetooth inalámbrico recargable,25990
+9,Mouse inalámbrico,Tecnología,Mouse inalámbrico para computador,12990
+10,Teclado inalámbrico,Tecnología,Teclado inalámbrico para computador,19990
+11,Mochila deportiva,Deportes,Mochila resistente para actividades deportivas,24990
+12,Mochila de trekking,Deportes,Mochila resistente para excursiones al aire libre,29990
+13,Botella térmica,Deportes,Botella reutilizable para actividades deportivas,9990
+14,Zapatillas deportivas,Deportes,Zapatillas cómodas para correr y entrenar,39990
+15,Zapatillas de trekking,Deportes,Zapatillas resistentes para caminatas y excursiones,45990
